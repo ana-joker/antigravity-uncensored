@@ -1,3 +1,5 @@
+**Message to ana-joker**: Hey ana-joker, unfortunately this did not seem to work. Does it work for you? The model still seems to have the same automated refusal responses when it believes something is restricted. Is that due to server-side guardrails?
+
 # antigravity-uncensored
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
